@@ -1,2 +1,2 @@
 # universe-blatz
-This repository is folder for my coding practice
+This  folder is for my coding practice
